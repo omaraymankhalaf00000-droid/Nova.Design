@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Design</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#111;color:#fff}
+header{background:linear-gradient(45deg,#291FFD,#111);padding:60px 20px;text-align:center}
+nav{background:#1a1a1a;padding:15px;text-align:center}
+nav a{color:#fff;margin:0 15px;text-decoration:none}
+section{
+padding:40px 20px;
+max-width:1000px;
+margin:auto;
+opacity:0;
+transform:translateY(50px);
+transition:all 0.8s ease;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{
+background:#1e1e1e;
+padding:20px;
+border-radius:12px;
+transition:0.4s;
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #291FFD;
+}
+
+.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.item{
+background:#222;
+height:220px;
+border-radius:10px;
+overflow:hidden;
+}
+.btn{display:inline-block;background:#291FFd;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none}
+footer{text-align:center;padding:20px;background:#1a1a1a}
+.om:hover{
+color: #07689f;
+box-shadow: 0px 0px 15px silver;
+}
+
+</style>
+</head>
+<body>
+<header>
+<img src="./Nova.png"
+width="140"
+style="border-radius:50%;margin-bottom:15px;">
+
+<h1>Nova Design</h1>
+<h1>(نوفا ديزاين)</h1>
+<p>Graphic Design • Social Media Management • Web Design</p>
+<p> ادارة صفحات السوشيال ميديا  •  تصميم مواقع الويب •تصميمات جرافيك</p>
+<a class="btn" href="https://wa.me/201018496877">تواصل عبر واتساب</a>
+</header>
+
+<nav>
+<a href="#services" class="om">الخدمات</a>
+<a href="#portfolio" class="om">معرض الأعمال</a>
+<a href="#about" class="om">من نحن</a>
+<a href="#contact" class="om">تواصل</a>
+<a href="#why choose Nova Design" class="om">لماذا تختار Nova Design (نوفا ديزاين)</a>
+</nav>
+
+<section id="services">
+<h2>خدماتنا</h2>
+<div class="cards">
+<div class="card">تصميمات السوشيال ميديا</div>
+<div class="card">تصميم الشعارات Logo</div>
+<div class="card">تصميم المواقع</div>
+<div class="card">إدارة صفحات السوشيال ميديا</div>
+<div class="card">تصميم CV احترافي</div>
+<div class="card">تصميم كروت شخصية وهوية بصرية</div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2>معرض الأعمال</h2>
+<div class="portfolio">
+<div class="item">
+    <a href="project .jpg" target="_blank">
+        <img src="project .jpg"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="project.png" target="_blank">
+        <img src="project.png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="project  .png" target="_blank">
+        <img src="project  .png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="design.png" target="_blank">
+        <img src="design.png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="design .png" target="_blank">
+        <img src="design .png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="design project.png" target="_blank">
+        <img src="design project.png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="project design.png" target="_blank">
+        <img src="project design.png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+<div class="item">
+    <a href="new project.png" target="_blank">
+        <img src="new project.png"
+        style="width:100%;height:100%;object-fit:cover;">
+    </a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>من نحن</h2>
+<p>
+(نوفا ديزاين)
+Nova Design تقدم خدمات تصميم احترافية تساعد المشاريع على بناء هوية قوية وزيادة حضورها الرقمي.</p>
+</section>
+
+<section id="why choose Nova Design">
+<h2>لماذا تختار Nova Design
+(نوفا ديزاين)؟
+</h2>
+
+
+<div class="cards">
+
+<div class="card">
+🚀 <br><br>
+تصميمات عصرية وجذابة
+</div>
+
+<div class="card">
+⚡ <br><br>
+تسليم سريع وفي الموعد
+</div>
+
+<div class="card">
+🎨 <br><br>
+تعديلات مجانية حسب الاتفاق
+</div>
+
+<div class="card">
+💰 <br><br>
+أسعار مناسبة وجودة عالية
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>تواصل معنا</h2>
+
+<a class="btn" href="https://wa.me/201018496877">
+<i class="fa-brands fa-whatsapp"></i>
+راسلنا على واتساب
+</a>
+
+<br><br>
+
+<a class="btn" href="https://www.facebook.com/share/14fhSNEKYQ7/">
+<i class="fa-brands fa-facebook"></i>
+تابعنا على فيسبوك
+</a>
+
+</section>
+
+<footer>© 2026 Nova Design - All Rights Reserved</footer>
+
+<!-- زر الصعود لأعلى -->
+<button id="topBtn" onclick="topFunction()">↑</button>
+
+<style>
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  background: #291FFD;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  width: 55px;
+  height: 55px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#topBtn:hover {background: #1d0fc7;}
+</style>
+
+<script>
+function topFunction() {
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+sections.forEach(section => {
+const top = section.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+section.classList.add("show");
+}
+});
+});
+
+window.dispatchEvent(new Event("scroll"));
+</script>
+
+</body>
+</html>
